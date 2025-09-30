@@ -10,6 +10,7 @@ My name is Ewerson Thalles, and I am currently pursuing my undergraduate degree 
 </p>
 
 ***
+
 <h3 align="center">My Skills 💻</h3>
 </p>
 
